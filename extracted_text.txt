@@ -1,0 +1,228 @@
+Chapter 1: Introduction to Artificial Intelligence
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Artificial Intelligence is the field of building systems capable of performing tasks that normally
+require human intelligence. AI applications include healthcare, finance, robotics, education, and
+transportation. The history of AI spans from rule-based systems to modern deep learning models.
+Chapter 2: Data and AI
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Data is the foundation of AI. Structured, semi-structured, and unstructured data are used to train
+models. Data quality, preprocessing, and feature engineering significantly impact model
+performance.
+Chapter 3: Machine Learning
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Machine Learning enables systems to learn patterns from data. Major types include supervised
+learning, unsupervised learning, and reinforcement learning. Algorithms include Linear Regression,
+Decision Trees, Random Forests, and Support Vector Machines.
+Chapter 4: Deep Learning
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Deep Learning uses neural networks with multiple hidden layers. Concepts include neurons,
+activation functions, forward propagation, backpropagation, and optimization.
+Chapter 5: Natural Language Processing
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+NLP focuses on enabling computers to understand human language. Tasks include tokenization,
+sentiment analysis, named entity recognition, translation, summarization, and question answering.
+Chapter 6: Computer Vision
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Computer Vision allows machines to interpret images and videos. Applications include object
+detection, image classification, facial recognition, and medical image analysis.
+Chapter 7: Large Language Models
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+LLMs are trained on massive text datasets. Examples include transformer-based architectures that
+perform text generation, summarization, coding assistance, and reasoning tasks.
+Chapter 8: Embeddings
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Embeddings convert text into numerical vectors. Similar concepts are placed closer together in
+vector space, enabling semantic search and retrieval.
+Chapter 9: Vector Databases
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Vector databases store embeddings efficiently. Popular solutions include FAISS, ChromaDB,
+Pinecone, and Weaviate. They enable fast similarity search.
+Chapter 10: Retrieval-Augmented Generation
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+RAG combines retrieval systems with LLMs. Documents are chunked, embedded, stored in vector
+databases, retrieved through similarity search, and supplied as context to an LLM.
+Chapter 11: Prompt Engineering
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Prompt engineering involves designing instructions that guide LLM behavior. Techniques include
+zero-shot, one-shot, few-shot prompting, and chain-of-thought prompting.
+Chapter 12: AI Ethics
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
+Ethical AI focuses on fairness, transparency, accountability, privacy, and responsible deployment.
+Bias mitigation and explainability are important considerations.
